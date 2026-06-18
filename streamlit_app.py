@@ -27,6 +27,15 @@ def sigmoid_with_taylor(lambda_value, x_value, n_value):
 
 st.set_page_config(page_title="Taylor Serisi ile Sigmoid", page_icon="Σ", layout="centered")
 
+st.markdown("""
+<div style='text-align: center; padding: 10px; border: 1px solid #ddd; border-radius: 8px; margin-bottom: 20px;'>
+    <b>Üniversite:</b> Nişantaşı Üniversitesi &nbsp;|&nbsp;
+    <b>Öğrenci:</b> Rayan Aksu &nbsp;|&nbsp;
+    <b>Öğrenci No:</b> 20251556003 &nbsp;|&nbsp;
+    <b>Ders Sorumlusu:</b> Prof. Dr. Hüseyin Irmak
+</div>
+""", unsafe_allow_html=True)
+
 st.title("Taylor Serisi ile Sigmoid Fonksiyonu")
 st.write("Bu uygulama S(x) = 1 / (1 + e^(-λx)) fonksiyonunu Taylor serisiyle yaklaşık hesaplar.")
 
